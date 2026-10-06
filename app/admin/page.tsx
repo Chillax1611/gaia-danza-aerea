@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { FaRegCalendarAlt } from "react-icons/fa";
 import { supabase } from "../../lib/supabase";
 import {
   FaTrash,
